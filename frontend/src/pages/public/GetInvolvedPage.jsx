@@ -3,7 +3,7 @@ import TmkPhoto from '../../components/public/TmkPhoto.jsx'
 import '../../styles/tmk-involved.css'
 
 const email = 'kevin@themillskorner.org'
-const phone = '+18186410190'
+const phone = '+16263440163'
 const emailHref = `mailto:${email}`
 
 export default function GetInvolvedPage() {
@@ -53,7 +53,7 @@ export default function GetInvolvedPage() {
             <p className="tmk-involved-lead"><strong>Kevin Mills</strong><br />Founder / Executive Director</p>
             <address>
               <div>Email <a href={emailHref}>{email}</a></div>
-              <div>Phone <a href={`tel:${phone}`}>(818) 641-0190</a></div>
+              <div>Phone <a href={`tel:${phone}`}>626.344.0163</a></div>
             </address>
             <div className="tmk-involved-actions" role="group" aria-label="Contact TMK">
               <a className="tmk-involved-button" href={emailHref}>Email TMK</a>
