@@ -80,6 +80,8 @@
 }
 @media (max-width: 768px) {
   .tmk-impact-hero-grid, .tmk-impact-editorial, .tmk-impact-partnership-grid, .tmk-impact-volunteers, .tmk-impact-academic-grid { grid-template-columns: 1fr; }
+  .tmk-impact-action .tmk-impact-editorial { row-gap: 1.5rem; }
+  .tmk-impact-action .tmk-impact-editorial h2 { margin-bottom: 0; }
   .tmk-impact-hero img { height: auto; max-height: 680px; }
   .tmk-impact-support-metrics, .tmk-impact-volunteer-metrics { grid-template-columns: 1fr 1fr; }
   .tmk-impact-volunteers img { min-height: 0; height: auto; }
