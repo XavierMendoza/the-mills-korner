@@ -18,7 +18,7 @@ export default function ImpactPage() {
   return <div className="tmk-impact-page">
     <section className="tmk-impact-hero" aria-labelledby="impact-title">
       <div className="tmk-wrap tmk-impact-hero-grid">
-        <div><p className="tmk-impact-eyebrow">Relationships. Service. Opportunity.</p><h1 id="impact-title">TMK's<br /><span>Kommunity<br />Impact</span></h1><p className="tmk-impact-lead">Impact reflects the reach of relationships, opportunity, and sustained community investment.</p><a className="tmk-impact-link" href="#verified-impact">See TMK's Verified Impact <span aria-hidden="true">↓</span></a></div>
+        <div><p className="tmk-impact-eyebrow">Relationships. Service. Opportunity.</p><h1 id="impact-title">TMK's<br /><span>Community<br />Impact</span></h1><p className="tmk-impact-lead">Impact reflects the reach of relationships, opportunity, and sustained community investment.</p><a className="tmk-impact-link" href="#verified-impact">See TMK's Verified Impact <span aria-hidden="true">↓</span></a></div>
         <figure><TmkPhoto name="supplies" priority sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>A heart of service, in the community.</figcaption></figure>
       </div>
     </section>

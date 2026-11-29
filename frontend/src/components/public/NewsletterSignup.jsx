@@ -1,7 +1,7 @@
 function NewsletterSignup() {
   return (
     <div className="newsletter">
-      <h2>Stay Konnected<br />With TMK</h2>
+      <h2>Stay Connected<br />with TMK</h2>
       <form
         method="POST"
         action="https://e3f8e079.sibforms.com/serve/MUIFAOfK16sCxmh4nt6oL-BPLYL5MgXTEQdpaxpEjLrDL1JeopN7EnTkRR-BLzLFQdidP2Zd5HZqF-SPDy_kDqn9ZJS5wawQpoNkiSZa9yuvjlQlGkZuCO-_v6Dz14Cxjx4mMYVjtSwCMz8an90kUKhAASmpPEX7QDHTIFFvB5a1135xzyjRWiUhBcJQ_GHSR-HQq8OIrrmli1ksXw=="

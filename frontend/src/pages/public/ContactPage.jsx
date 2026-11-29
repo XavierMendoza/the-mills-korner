@@ -8,7 +8,7 @@ const pathways = [
   ['Talk With TMK About Partnership Opportunities', '/partners'],
   ['Explore TMK Opportunities', '/opportunity'],
   ['Support TMK Through Giving', '/donate'],
-  ["See TMK's Kommunity Impact", '/impact'],
+  ["See TMK's Community Impact", '/impact'],
 ]
 
 export default function ContactPage() {
@@ -17,7 +17,7 @@ export default function ContactPage() {
       <section className="tmk-kontact-band tmk-kontact-dark" aria-labelledby="kontact-title">
         <div className="tmk-wrap tmk-kontact-hero">
           <div>
-            <h1 id="kontact-title">Kontact <span>The Mills Korner</span></h1>
+            <h1 id="kontact-title">Contact <span>The Mills Korner</span></h1>
             <p className="tmk-kontact-lead">Have a question, a partnership idea, or an interest in supporting the work? Get in touch with TMK directly.</p>
             <a className="tmk-kontact-button" href="#tmk-contact-details">Get in Touch With TMK <span aria-hidden="true">↓</span></a>
           </div>

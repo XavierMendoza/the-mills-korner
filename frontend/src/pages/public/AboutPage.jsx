@@ -83,7 +83,7 @@ export default function AboutPage() {
     <section className="tmk-about-section">
       <div className="tmk-wrap tmk-about-service">
         <figure><TmkPhoto name="community-event" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From the TMK photo collection.</figcaption></figure>
-        <div><p className="tmk-about-eyebrow">06 / A heart of service</p><h2>Show up for<br />the whole community.</h2><p>TMK's work reaches beyond athletics. Service, practical help, and support for families are part of the same commitment to young people's futures.</p><p>Mentors and community support help create the relationships and opportunities that young people need to move forward.</p><Link className="tmk-about-link" to="/impact">See TMK's Kommunity Impact →</Link></div>
+        <div><p className="tmk-about-eyebrow">06 / A heart of service</p><h2>Show up for<br />the whole community.</h2><p>TMK's work reaches beyond athletics. Service, practical help, and support for families are part of the same commitment to young people's futures.</p><p>Mentors and community support help create the relationships and opportunities that young people need to move forward.</p><Link className="tmk-about-link" to="/impact">See TMK's Community Impact →</Link></div>
       </div>
     </section>
 

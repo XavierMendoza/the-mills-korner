@@ -80,7 +80,7 @@ export default function GetInvolvedPage() {
           <h2 id="involved-next">Take the Next Step With TMK</h2>
           <div className="tmk-involved-actions">
             <a className="tmk-involved-button" href={emailHref}>Email TMK Directly</a>
-            <Link to="/impact">See TMK’s Kommunity Impact</Link>
+            <Link to="/impact">See TMK’s Community Impact</Link>
             <Link to="/donate">Support TMK Through Giving</Link>
           </div>
         </div>

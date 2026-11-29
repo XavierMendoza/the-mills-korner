@@ -82,7 +82,7 @@ export default function StoriesListPage() {
         <div className="tmk-wrap">
           <h2 id="more-tmk">Get to Know The Mills Korner</h2>
           <div className="tmk-stories-actions">
-            <Link to="/impact">See TMK's Kommunity Impact</Link>
+            <Link to="/impact">See TMK's Community Impact</Link>
             <Link to="/opportunity">Explore TMK Opportunities</Link>
             <Link to="/donate">Support TMK Through Giving</Link>
           </div>

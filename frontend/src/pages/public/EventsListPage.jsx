@@ -37,7 +37,7 @@ export default function EventsListPage() {
 
     <section id="tmk-event-updates" tabIndex={-1} className="tmk-events-section tmk-events-upcoming" aria-labelledby="upcoming-title">
       <div className="tmk-wrap">
-        {upcomingEvents.length > 0 ? <><p className="tmk-events-eyebrow">Gather around what matters</p><h2 id="upcoming-title">Upcoming TMK Events</h2><EventSchedule items={upcomingEvents} /></> : <div className="tmk-events-empty-grid"><div><p className="tmk-events-eyebrow">Upcoming events</p><h2 id="upcoming-title">More TMK Events<br />Are Coming</h2><p className="tmk-events-lead">Upcoming events will be announced here.</p><p>Event details and registration information will be published as they become available.</p><div className="tmk-events-empty-actions"><a className="tmk-events-button" href="#newsletter-email">Join the TMK Newsletter <span aria-hidden="true">↓</span></a><Link className="tmk-events-link" to="/opportunity">Explore TMK Opportunities →</Link><Link className="tmk-events-link" to="/impact">See TMK's Kommunity Impact →</Link></div></div><figure><TmkPhoto name="evening-gathering" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure></div>}
+        {upcomingEvents.length > 0 ? <><p className="tmk-events-eyebrow">Gather around what matters</p><h2 id="upcoming-title">Upcoming TMK Events</h2><EventSchedule items={upcomingEvents} /></> : <div className="tmk-events-empty-grid"><div><p className="tmk-events-eyebrow">Upcoming events</p><h2 id="upcoming-title">More TMK Events<br />Are Coming</h2><p className="tmk-events-lead">Upcoming events will be announced here.</p><p>Event details and registration information will be published as they become available.</p><div className="tmk-events-empty-actions"><a className="tmk-events-button" href="#newsletter-email">Join the TMK Newsletter <span aria-hidden="true">↓</span></a><Link className="tmk-events-link" to="/opportunity">Explore TMK Opportunities →</Link><Link className="tmk-events-link" to="/impact">See TMK's Community Impact →</Link></div></div><figure><TmkPhoto name="evening-gathering" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure></div>}
       </div>
     </section>
 
@@ -46,7 +46,7 @@ export default function EventsListPage() {
     </section>
 
     <section className="tmk-events-section tmk-events-community" aria-labelledby="community-title">
-      <div className="tmk-wrap"><p className="tmk-events-eyebrow">A heart of service</p><h2 id="community-title">TMK in the<br />Kommunity</h2><div className="tmk-events-community-photos"><figure><TmkPhoto name="bench-one" sizes="(max-width: 640px) 90vw, 45vw" /><figcaption>From the TMK photo collection.</figcaption></figure><figure><TmkPhoto name="football-team-group" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure></div></div>
+      <div className="tmk-wrap"><p className="tmk-events-eyebrow">A heart of service</p><h2 id="community-title">TMK in the<br />Community</h2><div className="tmk-events-community-photos"><figure><TmkPhoto name="bench-one" sizes="(max-width: 640px) 90vw, 45vw" /><figcaption>From the TMK photo collection.</figcaption></figure><figure><TmkPhoto name="football-team-group" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure></div></div>
     </section>
 
     <section className="tmk-events-section tmk-events-participate">

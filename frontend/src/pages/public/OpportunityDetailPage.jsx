@@ -60,7 +60,7 @@ export default function OpportunityDetailPage() {
             <div>
               <p className="tmk-opp-detail-metric">{academicMetric.value}{academicMetric.suffix}</p>
               <p>{academicMetric.name}</p>
-              <Link to="/impact">See TMK’s Kommunity Impact <span aria-hidden="true">↗</span></Link>
+              <Link to="/impact">See TMK’s Community Impact <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
         </section>

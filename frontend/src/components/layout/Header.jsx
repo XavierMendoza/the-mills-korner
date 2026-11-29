@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { NavLink } from 'react-router-dom'
-const navigationItems = [['About', '/about'], ['Impact', '/impact'], ['Opportunity', '/opportunity'], ['Stories', '/stories'], ['Partners', '/partners'], ['Events', '/events'], ['Get Involved', '/get-involved'], ['Kontact', '/contact']]
+const navigationItems = [['About', '/about'], ['Impact', '/impact'], ['Opportunity', '/opportunity'], ['Stories', '/stories'], ['Partners', '/partners'], ['Events', '/events'], ['Get Involved', '/get-involved'], ['Contact', '/contact']]
 export default function Header() {
   const [open, setOpen] = useState(false)
   const toggle = useRef(null)

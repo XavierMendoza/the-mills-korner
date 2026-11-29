@@ -60,7 +60,7 @@ export default function OpportunityListPage() {
     </section>
 
     <section className="tmk-op-section tmk-op-closing">
-      <div className="tmk-wrap"><p className="tmk-op-eyebrow">Help opportunity reach further</p><h2>Find your place<br />in the work.</h2><div className="tmk-op-actions"><Link className="tmk-op-button" to="/get-involved">Become a TMK Mentor <span aria-hidden="true">↗</span></Link><Link className="tmk-op-link" to="/impact">See TMK's Kommunity Impact →</Link><Link className="tmk-op-link" to="/stories">Read TMK Success Stories →</Link></div></div>
+      <div className="tmk-wrap"><p className="tmk-op-eyebrow">Help opportunity reach further</p><h2>Find your place<br />in the work.</h2><div className="tmk-op-actions"><Link className="tmk-op-button" to="/get-involved">Become a TMK Mentor <span aria-hidden="true">↗</span></Link><Link className="tmk-op-link" to="/impact">See TMK's Community Impact →</Link><Link className="tmk-op-link" to="/stories">Read TMK Success Stories →</Link></div></div>
     </section>
   </div>
 }

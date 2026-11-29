@@ -86,7 +86,7 @@ export default function DonatePage() {
 
       <section className="tmk-donate-band tmk-donate-impact">
         <div className="tmk-wrap">
-          <h2>TMK’s Kommunity Impact</h2>
+          <h2>TMK’s Community Impact</h2>
           <ul className="tmk-donate-metrics">
             {previewMetrics.map(metric => (
               <li key={metric.id}>
@@ -96,7 +96,7 @@ export default function DonatePage() {
               </li>
             ))}
           </ul>
-          <Link className="tmk-donate-button" to="/impact">See TMK's Full Kommunity Impact</Link>
+          <Link className="tmk-donate-button" to="/impact">See TMK's Full Community Impact</Link>
         </div>
       </section>
 
@@ -104,7 +104,7 @@ export default function DonatePage() {
         <div className="tmk-wrap">
           <h2>Other Ways to Support TMK</h2>
           <div className="tmk-donate-actions">
-            <Link to="/contact">Kontact The Mills Korner</Link>
+            <Link to="/contact">Contact The Mills Korner</Link>
             <Link to="/partners">Talk With TMK About Partnership Opportunities</Link>
             <Link to="/opportunity">See How TMK Supports Young People</Link>
           </div>

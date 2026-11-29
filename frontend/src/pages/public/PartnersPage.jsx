@@ -30,7 +30,7 @@ export default function PartnersPage() {
     </section>
 
     <section className="tmk-partners-section tmk-partners-reach" aria-labelledby="partnership-metric-title">
-      <div className="tmk-wrap tmk-partners-reach-grid"><div><p className="tmk-partners-eyebrow">Community collaboration</p><p className="tmk-partners-metric-value">{partnershipMetric.prefix}{partnershipMetric.value.toLocaleString('en-US')}{partnershipMetric.suffix}</p><h2 id="partnership-metric-title">{partnershipMetric.name}</h2><p className="tmk-partners-metric-period">{partnershipMetric.description}</p><Link className="tmk-partners-link" to="/impact">See TMK's Kommunity Impact →</Link></div><figure><TmkPhoto name="bench-one" sizes="(max-width: 768px) 90vw, 40vw" /><figcaption>From the TMK photo collection.</figcaption></figure></div>
+      <div className="tmk-wrap tmk-partners-reach-grid"><div><p className="tmk-partners-eyebrow">Community collaboration</p><p className="tmk-partners-metric-value">{partnershipMetric.prefix}{partnershipMetric.value.toLocaleString('en-US')}{partnershipMetric.suffix}</p><h2 id="partnership-metric-title">{partnershipMetric.name}</h2><p className="tmk-partners-metric-period">{partnershipMetric.description}</p><Link className="tmk-partners-link" to="/impact">See TMK's Community Impact →</Link></div><figure><TmkPhoto name="bench-one" sizes="(max-width: 768px) 90vw, 40vw" /><figcaption>From the TMK photo collection.</figcaption></figure></div>
     </section>
 
     <section className="tmk-partners-action">
@@ -42,7 +42,7 @@ export default function PartnersPage() {
     </section>
 
     <section className="tmk-partners-section tmk-partners-closing">
-      <div className="tmk-wrap"><p className="tmk-partners-eyebrow">Shared work. Greater reach.</p><h2>Bring Your Organization<br />Into the Conversation</h2><div className="tmk-partners-actions"><Link className="tmk-partners-button" to="/contact">Kontact The Mills Korner <span aria-hidden="true">↗</span></Link><Link className="tmk-partners-link" to="/impact">See TMK's Kommunity Impact →</Link><Link className="tmk-partners-link" to="/donate">Support TMK Through Giving →</Link></div></div>
+      <div className="tmk-wrap"><p className="tmk-partners-eyebrow">Shared work. Greater reach.</p><h2>Bring Your Organization<br />Into the Conversation</h2><div className="tmk-partners-actions"><Link className="tmk-partners-button" to="/contact">Contact The Mills Korner <span aria-hidden="true">↗</span></Link><Link className="tmk-partners-link" to="/impact">See TMK's Community Impact →</Link><Link className="tmk-partners-link" to="/donate">Support TMK Through Giving →</Link></div></div>
     </section>
   </div>
 }
