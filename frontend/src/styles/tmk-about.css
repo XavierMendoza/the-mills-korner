@@ -9,11 +9,11 @@
 .tmk-about :is(h1, h2, h3, a) { color: inherit; }
 .site-shell .tmk-about :is(a, button):focus-visible { outline: 3px solid var(--about-red); outline-offset: 5px; box-shadow: 0 0 0 2px white; }
 .tmk-about h1 { margin: 0 0 1.5rem; font-size: clamp(3.75rem, 8vw, 7.5rem); font-weight: 850; line-height: .98; letter-spacing: -.065em; }
-.tmk-about h2 { margin: 0 0 1.75rem; font-size: clamp(2.25rem, 4.2vw, 4rem); font-weight: 850; line-height: 1.04; letter-spacing: -.05em; }
+.tmk-about h2, .tmk-about .tmk-about-editorial-caption { margin: 0 0 1.75rem; font-size: clamp(2.25rem, 4.2vw, 4rem); font-weight: 850; line-height: 1.04; letter-spacing: -.05em; }
 .tmk-about h3 { font-size: 1.6rem; letter-spacing: -.025em; }
 .tmk-about p { max-width: 60ch; }
 .tmk-about .tmk-about-eyebrow { color: #a91927; font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; margin: 0 0 1.5rem; }
-.tmk-about-lead { font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.6; }
+.tmk-about-lead, .tmk-about-prose h2 { font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.6; }
 .tmk-about .tmk-about-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding: 1rem 1.3rem; background: var(--about-red); color: white; font-weight: 750; line-height: 1.4; text-decoration: none; }
 .tmk-about .tmk-about-button:hover { background: #a51927; }
 .tmk-about .tmk-about-link { display: inline-block; padding-block: .6rem; font-size: .95rem; font-weight: 750; text-decoration-color: var(--about-red); text-underline-offset: .4rem; }
@@ -30,6 +30,7 @@
 .tmk-about-portrait figcaption { position: relative; padding: .85rem 1rem; background: #252525; font-size: .8rem; }
 .tmk-about-editorial { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(3rem, 7vw, 7rem); }
 .tmk-about-prose { max-width: 42rem; }
+.tmk-about-prose h2 { margin-bottom: 1rem; font-weight: 650; letter-spacing: normal; }
 .tmk-about-prose > p:last-of-type { margin-bottom: 0; }
 .tmk-about-prose .tmk-about-link { margin-top: 1.25rem; }
 .tmk-about-belief { padding-block: clamp(4rem, 8vw, 8rem); border-left: 8px solid var(--about-red); background: var(--about-black); color: white; }
