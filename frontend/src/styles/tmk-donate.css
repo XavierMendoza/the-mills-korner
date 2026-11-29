@@ -65,10 +65,18 @@
 .tmk-donate-impact { background: white; }
 .tmk-donate-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .tmk-donate-metrics li { padding-block: 1.5rem; border-top: 1px solid #ccc; }
+.tmk-donate-other-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 2rem 0; padding: 0; list-style: none; }
+.tmk-donate-other-options li { padding: clamp(1.25rem, 2.5vw, 2rem); background: white; border: 1px solid #d6d1ca; border-top: 4px solid var(--donate-red); }
+.tmk-donate-other-options h3 { margin: 0 0 1rem; color: inherit; font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.15; letter-spacing: -.025em; }
+.tmk-donate-other-options p { max-width: 60ch; }
+.tmk-donate-other-options p:last-child { margin-bottom: 0; }
 .site-shell .tmk-donate a:focus-visible, .tmk-donate :is(#give-once, #monthly):focus-visible { outline: 3px solid #141414; outline-offset: 4px; }
 .site-shell .tmk-donate :is(.tmk-donate-dark, .tmk-donate-once) a:focus-visible { outline-color: white; }
 @media (max-width: 1024px) {
   .tmk-donate-monthly { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .tmk-donate-other-options { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 768px) {
   .tmk-donate-split { grid-template-columns: 1fr; }
