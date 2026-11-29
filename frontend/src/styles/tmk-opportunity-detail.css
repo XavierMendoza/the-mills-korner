@@ -24,8 +24,12 @@
 }
 .tmk-opp-detail-back { display: inline-block; padding-block: .65rem; margin-bottom: 1.25rem; }
 .tmk-opp-detail a { font-weight: 700; text-underline-offset: .25em; }
-.tmk-opp-detail-lead { max-width: 55ch; margin: 0; font-size: clamp(1.15rem, 2vw, 1.5rem); }
-.tmk-opp-detail header .tmk-opp-detail-lead { color: #ff8791; }
+.tmk-opp-detail-lead, .tmk-opp-detail header .tmk-opp-detail-supporting { max-width: 55ch; margin: 0; font-size: clamp(1.15rem, 2vw, 1.5rem); }
+.tmk-opp-detail-eyebrow { margin: 0 0 1rem; color: #ff8791; font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.tmk-opp-detail header .tmk-opp-detail-supporting { color: #ff8791; font-weight: 750; line-height: 1.35; letter-spacing: normal; }
+.tmk-opp-detail header .tmk-opp-detail-lead { margin-top: 1rem; color: #ddd; }
+.tmk-opp-detail-overview { align-items: start; }
+.tmk-opp-detail-overview-copy > p + p { margin-top: 1rem; }
 .tmk-opp-detail img {
   display: block;
   width: 100%;

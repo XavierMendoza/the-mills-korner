@@ -31,6 +31,12 @@ export default function OpportunityDetailPage() {
   }
 
   const related = opportunities.filter(entry => entry.slug !== slug)
+  const {
+    title = item.title,
+    heading = item.short_description,
+    intro,
+    paragraphs = [item.description],
+  } = item.detail ?? {}
 
   return (
     <article className="tmk-opp-detail">
@@ -38,16 +44,20 @@ export default function OpportunityDetailPage() {
         <div className="tmk-wrap tmk-opp-detail-band tmk-opp-detail-split">
           <div>
             <Link className="tmk-opp-detail-back" to="/opportunity"><span aria-hidden="true">← </span>All TMK Opportunities</Link>
-            <h1>{item.title}</h1>
-            <p className="tmk-opp-detail-lead">{item.short_description}</p>
+            <p className="tmk-opp-detail-eyebrow">{item.title}</p>
+            <h1>{title}</h1>
+            <h2 className="tmk-opp-detail-supporting">{heading}</h2>
+            {intro && <p className="tmk-opp-detail-lead">{intro}</p>}
           </div>
           <TmkPhoto name={heroPhotos[slug]} priority sizes={heroSizes} />
         </div>
       </header>
 
-      <section className="tmk-wrap tmk-opp-detail-band tmk-opp-detail-split" aria-labelledby="opportunity-overview">
+      <section className="tmk-wrap tmk-opp-detail-band tmk-opp-detail-split tmk-opp-detail-overview" aria-labelledby="opportunity-overview">
         <h2 id="opportunity-overview">Why It Matters</h2>
-        <p className="tmk-opp-detail-lead">{item.description}</p>
+        <div className="tmk-opp-detail-overview-copy">
+          {paragraphs.map(paragraph => <p key={paragraph} className="tmk-opp-detail-lead">{paragraph}</p>)}
+        </div>
         {slug === 'leadership-development' && (
           <TmkPhoto name="field-action-drill" className="tmk-opp-detail-action-photo" sizes={heroSizes} />
         )}
