@@ -805,6 +805,26 @@ interior designs stay intact. */
   margin-bottom:.5rem;
 }
 
+.tmk-footer-social {
+  display:flex;
+  gap:.75rem;
+}
+
+.tmk-footer-social a {
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border:1px solid #777;
+  border-radius:50%;
+}
+
+.tmk-footer-social a:hover {
+  color:#ff8791;
+  border-color:currentColor;
+  background:#252525;
+}
+
 .tmk-footer-bottom {
   border-top:1px solid #444;
   padding-block:1.5rem;
