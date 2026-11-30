@@ -6,9 +6,9 @@ import TmkPhoto from '../../components/public/TmkPhoto.jsx'
 import '../../styles/tmk-events.css'
 
 const gatheringThemes = [
-  ['Connection', 'Young people, families, mentors, volunteers, and community supporters coming together.'],
-  ['Mentorship & leadership', 'Guidance, encouragement, and opportunities to grow.'],
-  ['Service & community', 'Practical help, shared participation, and a heart of service.'],
+  ['Connection', 'Bringing young people, families, mentors, volunteers, and community partners together to cultivate meaningful relationships, foster belonging, and unite around a shared purpose.'],
+  ['Mentorship & Leadership', 'Empowering young people through intentional guidance, shared life experiences, and opportunities to develop confidence, character, and the capacity to lead through service.'],
+  ['Service & Community', 'Turning compassion into action through practical assistance, collective engagement, and a shared commitment to leaving every life we touch better than we found it.'],
 ]
 
 function EventSchedule({ items }) {
@@ -32,12 +32,43 @@ export default function EventsListPage() {
 
   return <div className="tmk-events-page">
     <section className="tmk-events-hero" aria-labelledby="events-title">
-      <div className="tmk-wrap tmk-events-hero-grid"><div><p className="tmk-events-eyebrow">Gather. Serve. Grow.</p><h1 id="events-title">Where TMK<br /><span>Shows Up</span></h1><p className="tmk-events-lead">TMK events bring young people, families, mentors, volunteers, and community supporters together.</p><a className="tmk-events-link" href="#tmk-event-updates">See TMK Event Updates <span aria-hidden="true">↓</span></a></div><figure><TmkPhoto name="event-booth" priority sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>The Mills Korner in the community.</figcaption></figure></div>
+      <div className="tmk-wrap tmk-events-hero-grid">
+        <div>
+          <p className="tmk-events-eyebrow">Gather. Serve. Grow.</p>
+          <h1 id="events-title">Where TMK Brings<br /><span>Community Together</span></h1>
+          <p className="tmk-events-lead">TMK events bring young people, families, mentors, volunteers, and community partners together through a shared commitment to service, meaningful connection, and personal growth.</p>
+          <p>Each gathering creates opportunities to strengthen relationships, share knowledge and experiences, empower others, and leave our communities better than we found them.</p>
+          <a className="tmk-events-link" href="#tmk-event-updates">See TMK Event Updates <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure><TmkPhoto name="event-booth" priority sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>The Mills Korner in the community.</figcaption></figure>
+      </div>
     </section>
 
     <section id="tmk-event-updates" tabIndex={-1} className="tmk-events-section tmk-events-upcoming" aria-labelledby="upcoming-title">
       <div className="tmk-wrap">
-        {upcomingEvents.length > 0 ? <><p className="tmk-events-eyebrow">Gather around what matters</p><h2 id="upcoming-title">Upcoming TMK Events</h2><EventSchedule items={upcomingEvents} /></> : <div className="tmk-events-empty-grid"><div><p className="tmk-events-eyebrow">Upcoming events</p><h2 id="upcoming-title">More TMK Events<br />Are Coming</h2><p className="tmk-events-lead">Upcoming events will be announced here.</p><p>Event details and registration information will be published as they become available.</p><div className="tmk-events-empty-actions"><a className="tmk-events-button" href="#newsletter-email">Join the TMK Newsletter <span aria-hidden="true">↓</span></a><Link className="tmk-events-link" to="/opportunity">Explore TMK Opportunities →</Link><Link className="tmk-events-link" to="/impact">See TMK's Community Impact →</Link></div></div><figure><TmkPhoto name="evening-gathering" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure></div>}
+        {upcomingEvents.length > 0 ? (
+          <>
+            <p className="tmk-events-eyebrow">Gather around what matters</p>
+            <h2 id="upcoming-title">Upcoming TMK Events</h2>
+            <EventSchedule items={upcomingEvents} />
+          </>
+        ) : (
+          <div className="tmk-events-empty-grid">
+            <div>
+              <p className="tmk-events-eyebrow">Upcoming events</p>
+              <h2 id="upcoming-title">More Opportunities to Connect, Serve, and Grow</h2>
+              <p className="tmk-events-lead">Stay connected as TMK continues to create meaningful opportunities for young people, families, volunteers, and community partners to gather with purpose, serve with compassion, and grow together.</p>
+              <p>Upcoming events, participation opportunities, and registration details will be shared here as they become available.</p>
+              <p>Be part of what comes next. Together, we can make a lasting difference.</p>
+              <div className="tmk-events-empty-actions">
+                <a className="tmk-events-button" href="#newsletter-email">Join the TMK Newsletter <span aria-hidden="true">↓</span></a>
+                <Link className="tmk-events-link" to="/opportunity">Explore TMK Opportunities →</Link>
+                <Link className="tmk-events-link" to="/impact">See TMK's Community Impact →</Link>
+              </div>
+            </div>
+            <figure><TmkPhoto name="evening-gathering" sizes="(max-width: 768px) 90vw, 45vw" /><figcaption>From TMK's community photography.</figcaption></figure>
+          </div>
+        )}
       </div>
     </section>
 

@@ -8,7 +8,7 @@
 }
 .tmk-events-page :is(h1, h2, h3, a) { color: inherit; }
 .site-shell .tmk-events-page a:focus-visible { outline: 3px solid var(--events-red); outline-offset: 5px; box-shadow: 0 0 0 2px white; }
-.tmk-events-page h1 { margin: 0 0 1.75rem; font-size: clamp(3.5rem, 7vw, 6.5rem); font-weight: 850; line-height: .98; letter-spacing: -.06em; }
+.tmk-events-page h1 { margin: 0 0 1.75rem; font-size: clamp(2.5rem, 5.4vw, 4.75rem); font-weight: 850; line-height: .98; letter-spacing: -.06em; text-wrap: balance; }
 .tmk-events-page h2 { margin: 0 0 1.75rem; font-size: clamp(2.3rem, 4.2vw, 4rem); font-weight: 850; line-height: 1.04; letter-spacing: -.05em; }
 .tmk-events-page p { max-width: 60ch; }
 .tmk-events-page figure { margin: 0; }
@@ -27,6 +27,7 @@
 .tmk-events-hero img { display: block; width: 100%; height: auto; }
 .tmk-events-hero figcaption { padding: .75rem 1rem; color: #ccc; background: #252525; font-size: .8rem; }
 .tmk-events-empty-grid { display: grid; grid-template-columns: 1fr .9fr; gap: clamp(3rem, 7vw, 7rem); align-items: center; }
+.tmk-events-empty-grid h2 { text-wrap: balance; }
 .tmk-events-empty-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; margin-top: 2rem; }
 .tmk-events-empty-grid img { display: block; width: 100%; height: auto; border-bottom: 5px solid var(--events-red); }
 .tmk-events-empty-grid figcaption { padding-top: .75rem; color: #666; font-size: .8rem; }
@@ -63,12 +64,12 @@
 }
 @media (max-width: 768px) {
   .tmk-events-hero-grid, .tmk-events-empty-grid { grid-template-columns: 1fr; }
+  .tmk-events-page h1 { font-size: clamp(2.5rem, 10vw, 4.25rem); }
   .tmk-events-hero figure { max-width: 500px; }
   .tmk-events-theme-grid { grid-template-columns: 1fr; gap: 2rem; }
   .tmk-events-row { grid-template-columns: 10rem 1fr; gap: 2rem; }
 }
 @media (max-width: 640px) {
-  .tmk-events-page h1 { font-size: clamp(3rem, 11vw, 4.5rem); }
   .tmk-events-community-photos, .tmk-events-row { grid-template-columns: 1fr; }
   .tmk-events-hero-grid { gap: 2.5rem; }
   .tmk-events-community-photos { gap: 2.5rem; }
