@@ -55,7 +55,11 @@ export default function StoriesListPage() {
         <div className="tmk-wrap tmk-stories-hero-grid">
           <div>
             <h1 id="stories-title">Stories That <span>Stay With Us</span></h1>
-            <p className="tmk-stories-lead">Eight testimonials reflect on Kevin Mills, mentorship, and relationships that span years.</p>
+            <h2 className="tmk-stories-lead">The Enduring Impact of Meaningful Relationships.</h2>
+            <div className="tmk-stories-intro">
+              <p>Through personal testimonials, individuals share their experiences with Kevin Mills and reflect on his commitment to mentorship, servant leadership, and empowering others to become the best versions of themselves.</p>
+              <p>Their stories speak to the transformative power of meaningful relationships, shared life experiences, and an unwavering commitment to leaving every life he touches better than he found it.</p>
+            </div>
             <a href="#tmk-testimonials">Explore the TMK Testimonials <span aria-hidden="true">↓</span></a>
           </div>
           <figure className="tmk-story-photo">

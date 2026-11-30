@@ -16,7 +16,21 @@
 }
 .tmk-stories-page h1 { font-size: clamp(3rem, 5.7vw, 5.5rem); text-wrap: balance; }
 .tmk-stories-page h2 { font-size: clamp(2rem, 4vw, 3.65rem); }
-.tmk-stories-lead { max-width: 37ch; color: #ddd; font-size: clamp(1.125rem, 2vw, 1.45rem); }
+.tmk-stories-hero .tmk-stories-lead {
+  margin-bottom: .875rem;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.tmk-stories-intro {
+  max-width: 52ch;
+  margin-bottom: 1.5rem;
+  color: #ddd;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.6;
+}
+.tmk-stories-intro p { margin: 0; text-wrap: pretty; }
+.tmk-stories-intro p + p { margin-top: .75rem; }
 .tmk-stories-hero, .tmk-stories-closing { color: white; background: var(--stories-black); }
 .tmk-stories-hero h1 span { display: block; color: #ff8791; }
 
