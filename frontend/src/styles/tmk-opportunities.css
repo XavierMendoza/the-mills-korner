@@ -55,8 +55,8 @@
 .tmk-op-connections li:first-child { padding-left: 0; }
 .tmk-op-connections li:last-child { border-right: 0; }
 .tmk-op-connections span { display: block; color: #ff7b88; font-size: .75rem; letter-spacing: .1em; margin-bottom: 1rem; }
-.tmk-op-athletics { display: grid; grid-template-columns: 1.1fr 1fr; background: white; }
-.tmk-op-athletics > img { display: block; width: 100%; height: 100%; min-height: 480px; object-fit: cover; }
+.tmk-op-athletics { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; background: white; }
+.tmk-op-athletics > img { display: block; width: 100%; height: auto; }
 .tmk-op-feature-copy { padding: clamp(2rem, 5vw, 5rem); align-self: center; }
 .tmk-op-feature-copy > p:not(.tmk-op-eyebrow) { color: #525252; }
 .tmk-op-mentorship-grid { display: grid; grid-template-columns: 1.1fr .8fr; gap: clamp(3rem, 7vw, 7rem); align-items: center; }
@@ -83,7 +83,6 @@
   .tmk-op-area--leadership-development { grid-template-columns: 1fr; }
   .tmk-op-area--leadership-development > img { height: auto; }
   .tmk-op-athletics { grid-template-columns: 1fr; }
-  .tmk-op-athletics > img { height: auto; min-height: 0; }
   .tmk-op-feature-copy { padding: 3rem 1.5rem; }
   .tmk-op-connections { grid-template-columns: 1fr 1fr; gap: 1rem; }
   .tmk-op-connections li { border-right: 0; padding-inline: 0; }

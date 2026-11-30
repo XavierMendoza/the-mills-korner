@@ -74,7 +74,7 @@ export default function OpportunityListPage() {
     </section>
 
     <section className="tmk-op-athletics">
-      <TmkPhoto name="football-night-huddle" />
+      <TmkPhoto name="child-on-athletic-field" sizes="(max-width: 768px) 100vw, 52.4vw" />
       <div className="tmk-op-feature-copy">
         <p className="tmk-op-eyebrow">A pathway within Leadership Development</p>
         <h2>Leadership Is Built<br />in the Moment</h2>

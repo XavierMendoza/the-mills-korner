@@ -86,11 +86,11 @@ All 51 pre-existing image files retain their original bytes. The new descriptive
 | `KM#39.jpeg` | `tmk-football-number-39-web.webp` | 481 × 598 | Football player wearing number 39 on the field | Football archive context | Stories |
 | `Screenshot 2026-11-08 at 1.55.26 PM.png` | `tmk-field-action-turn-web.webp` | 481 × 618 | Athlete changing direction on a grass field | Athletics pathway | Home |
 | `Screenshot 2026-11-08 at 1.56.47 PM.png` | `tmk-football-team-group-web.webp` | 640 × 340 | Football team assembled on a grass field | Team and community archive | Stories, Events |
-| `Screenshot 2026-11-08 at 1.58.24 PM.png` | `tmk-field-action-drill-web.webp` | 404 × 640 | Athlete running a drill on a grass field | Athletics pathway in action | Leadership Development |
+| `Screenshot 2026-11-08 at 1.58.24 PM.png` | `tmk-field-action-drill-web.webp` | 404 × 640 | Athlete running a drill on a grass field | Athletics pathway in action | Retained in the collection after the Leadership Development photo update |
 | `Screenshot 2026-11-08 at 2.01.21 PM.png` | `tmk-football-field-guidance-web.webp` | 415 × 640 | A football being handed to a player during a field session | Coaching and guidance | Mentorship |
 | `Screenshot 2026-11-08 at 2.04.47 PM.png` | `tmk-football-field-group-web.webp` | 520 × 480 | Three people standing together on a football field | Coaching and field context | Stories |
 | `Screenshot 2026-11-08 at 2.05.43 PM.png` | `tmk-community-evening-group-web.webp` | 640 × 429 | Four people posing together at an evening gathering | Community and connection | Stories, Partners |
-| `Screenshot 2026-11-08 at 2.13.41 PM.png` | `tmk-football-night-huddle-web.webp` | 640 × 474 | Football players and a coach gathered under stadium lights | Coaching history | About, Opportunity landing (athletics) |
+| `Screenshot 2026-11-08 at 2.13.41 PM.png` | `tmk-football-night-huddle-web.webp` | 640 × 474 | Football players and a coach gathered under stadium lights | Coaching history | About |
 
 ### Previously indexed images currently in use
 Each row maps an original or retained conversion to the optimized public file selected by the current site. The tables above record the source dimensions and standalone WebP dimensions. In the responsive pairs below, dimensions are listed in filename order.
@@ -117,4 +117,15 @@ Each row maps an original or retained conversion to the optimized public file se
 - `community-embrace-illustration.jpg` is retained as artwork. This pass uses documentary photography on public pages.
 - Larger `-web.webp` huddle, champions, and founder variants remain available. The listed pages serve the smaller responsive derivatives.
 
-The service group now appears on three pages, down from eleven. Service supplies appear on three, down from five. The Bulldogs coaching photo appears once each on four pages, including the Opportunity mentorship section. The Opportunity athletics section uses the stadium huddle to show a different scene. Home, Impact, and Donate retain the service images to connect the site’s introduction, community distribution, and giving. The community-event portrait connects the About, Partners, and Kontact pages to TMK’s community. The two bench photographs support the relationship and community sections. Kevin’s official portrait and the brand marks are intentional exceptions.
+The service group now appears on three pages, down from eleven. Service supplies appear on three, down from five. The Bulldogs coaching photo appears once each on four pages, including the Opportunity mentorship section. Home, Impact, and Donate retain the service images to connect the site’s introduction, community distribution, and giving. The community-event portrait connects the About, Partners, and Kontact pages to TMK’s community. The two bench photographs support the relationship and community sections. Kevin’s official portrait and the brand marks are intentional exceptions.
+
+## November 30 client photography update
+
+The client supplied two PNGs. The literal `%20` filename `keyon%20-%20the%20beginning.png` was renamed to `tmk-child-on-athletic-field-original.png`. Both PNGs retain their original bytes. Pillow encoded the WebP variants at quality 88 using proportional Lanczos downsampling. Both sets preserve the source framing. The larger training variant uses the source width of 1024px.
+
+| Retained PNG | PNG dimensions and bytes | WebP variants (dimensions and bytes) | Public placement |
+| --- | --- | --- | --- |
+| `tmk-child-on-athletic-field-original.png` | 1450 × 1085, 3,152,391 B | `brand/child-on-athletic-field-640.webp` (640 × 479, 53,096 B), `brand/child-on-athletic-field-1280.webp` (1280 × 958, 153,004 B) | `/opportunity`, Leadership Is Built in the Moment |
+| `km3.png` | 1024 × 1535, 1,739,062 B | `brand/athlete-resistance-training-640.webp` (640 × 959, 57,622 B), `brand/athlete-resistance-training-1024.webp` (1024 × 1535, 127,726 B) | `/opportunity/leadership-development`, Why It Matters |
+
+Home also has a Leadership Is Built in the Moment section and still uses `tmk-field-action-turn-web.webp`. The former Opportunity athletics photo, `tmk-football-night-huddle-web.webp`, remains in use on About. The former Leadership Development overview photo, `tmk-field-action-drill-web.webp`, remains in the collection.

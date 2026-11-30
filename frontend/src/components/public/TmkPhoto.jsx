@@ -13,6 +13,8 @@ const photos = {
   'football-field-group': [520, 480, 'Three people standing together on a football field', 'tmk-football-field-group-web.webp'],
   'community-evening-group': [640, 429, 'Four people posing together at an evening gathering', 'tmk-community-evening-group-web.webp'],
   'football-night-huddle': [640, 474, 'Football players and a coach gathered under stadium lights', 'tmk-football-night-huddle-web.webp'],
+  'child-on-athletic-field': [1450, 1085, 'Young child wearing a red number 23 shirt on an athletic field'],
+  'athlete-resistance-training': [1024, 1535, 'Athlete in a green shirt training with a waist-mounted resistance cord against a black background', undefined, [640, 1024]],
   'bench-one': [1500, 2000, 'Three young people sitting together on an outdoor bench', 'tmk-youth-group-bench-1-web.webp'],
   'bench-two': [1500, 2000, 'Three young people sitting together on an outdoor bench', 'tmk-youth-group-bench-2-web.webp'],
   'youth-pair': [1500, 2000, 'Two young people standing together outdoors', 'tmk-youth-pair-outdoors-web.webp'],
@@ -21,9 +23,10 @@ const photos = {
   'event-booth': [1892, 2000, 'The Mills Korner booth with a branded table, banner, and canopy', 'tmk-event-booth-web.webp'],
 }
 export default function TmkPhoto({ name, priority = false, decorative = false, sizes = '(max-width: 768px) 100vw, 50vw', className = '' }) {
-  const [width, height, alt, file] = photos[name]
-  const src = file ? `/images/tmk/${file}` : `/images/tmk/brand/${name}-1280.webp`
-  const srcSet = file ? undefined : `/images/tmk/brand/${name}-640.webp 640w, /images/tmk/brand/${name}-1280.webp 1280w`
+  const [width, height, alt, file, widths = [640, 1280]] = photos[name]
+  const base = `/images/tmk/brand/${name}`
+  const src = file ? `/images/tmk/${file}` : `${base}-${widths.at(-1)}.webp`
+  const srcSet = file ? undefined : widths.map(candidate => `${base}-${candidate}.webp ${candidate}w`).join(', ')
   return (
     <img
       className={className}

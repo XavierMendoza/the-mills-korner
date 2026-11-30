@@ -59,7 +59,11 @@ export default function OpportunityDetailPage() {
           {paragraphs.map(paragraph => <p key={paragraph} className="tmk-opp-detail-lead">{paragraph}</p>)}
         </div>
         {slug === 'leadership-development' && (
-          <TmkPhoto name="field-action-drill" className="tmk-opp-detail-action-photo" sizes={heroSizes} />
+          <TmkPhoto
+            name="athlete-resistance-training"
+            className="tmk-opp-detail-action-photo"
+            sizes="(max-width: 400px) calc(100vw - 2.5rem), 360px"
+          />
         )}
       </section>
 
