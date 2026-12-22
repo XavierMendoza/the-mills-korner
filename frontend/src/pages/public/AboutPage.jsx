@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import CandidSeal, { CandidProfileLink } from '../../components/public/CandidSeal.jsx'
 import TmkPhoto from '../../components/public/TmkPhoto.jsx'
 import '../../styles/tmk-about.css'
 
@@ -110,6 +111,19 @@ export default function AboutPage() {
           <p>At the heart of our service is a simple commitment: to leave every life we touch better than we found it.</p>
           <Link className="tmk-about-link" to="/impact">See TMK's Community Impact →</Link>
         </div>
+      </div>
+    </section>
+
+    <section className="tmk-about-section tmk-candid-about" aria-labelledby="about-transparency-title">
+      <div className="tmk-wrap tmk-candid-panel">
+        <div className="tmk-candid-copy">
+          <h2 id="about-transparency-title">Committed to Transparency. Dedicated to Impact.</h2>
+          <p>At The Mills Korner, we believe the trust placed in us deserves accountability, integrity and responsible stewardship.</p>
+          <p>Candid awarded The Mills Korner its Platinum Seal of Transparency based on the information we shared.</p>
+          <p>We invite our donors, partners and community members to explore our nonprofit profile and learn how their support helps us create meaningful opportunities and transform lives.</p>
+          <CandidProfileLink />
+        </div>
+        <CandidSeal width={160} />
       </div>
     </section>
 

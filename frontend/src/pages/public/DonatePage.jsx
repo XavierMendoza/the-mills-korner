@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import CandidSeal, { CandidProfileLink } from '../../components/public/CandidSeal.jsx'
 import DonateLink from '../../components/public/DonateLink.jsx'
 import TmkPhoto from '../../components/public/TmkPhoto.jsx'
 import { monthlyDonationOptions, oneTimeDonationUrl } from '../../config/donations.js'
@@ -77,6 +78,15 @@ export default function DonatePage() {
             <p className="tmk-donate-checkout">Donation checkout opens on Stripe in a new tab.</p>
           </div>
         </div>
+      </section>
+
+      <section className="tmk-wrap tmk-candid-panel tmk-candid-giving" aria-labelledby="give-confidence-title">
+        <div className="tmk-candid-copy">
+          <h2 id="give-confidence-title">Give With Confidence</h2>
+          <p>Your generosity deserves transparency, accountability and responsible stewardship.</p>
+          <CandidProfileLink label="View Our Nonprofit Profile" />
+        </div>
+        <CandidSeal width={140} />
       </section>
 
       <section className="tmk-donate-band" aria-labelledby="monthly">

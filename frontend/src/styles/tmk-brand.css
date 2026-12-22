@@ -136,6 +136,19 @@ interior designs stay intact. */
   gap:2rem;
 }
 
+.tmk-header-branding {
+  display:flex;
+  flex:none;
+  align-items:center;
+  gap:clamp(.75rem,1.4vw,1.25rem);
+}
+
+.tmk-header-branding .tmk-candid-seal span {
+  padding:.25rem;
+  font-size:.6875rem;
+  line-height:1.15;
+}
+
 .tmk-brand {
   display:flex;
   align-items:center;
@@ -165,7 +178,6 @@ interior designs stay intact. */
 
 .tmk-header nav {
   display:flex;
-  flex-wrap:wrap;
   align-items:center;
   gap:clamp(.8rem,1.8vw,1.7rem);
 }
@@ -174,6 +186,7 @@ interior designs stay intact. */
   font-size:.85rem;
   font-weight:700;
   text-decoration:none;
+  white-space:nowrap;
   padding-block:.75rem;
   border-bottom:2px solid transparent;
 }
@@ -198,9 +211,13 @@ interior designs stay intact. */
   background:#a51927;
 }
 
-@media (min-width:961px) and (max-width:1200px) {
+@media (max-width:1200px) {
+  .tmk-header-branding .tmk-candid-seal { max-width:72px; }
+}
+
+@media (min-width:1024px) and (max-width:1200px) {
   .tmk-header-inner { gap:1rem; }
-  .tmk-header nav { gap:.85rem; }
+  .tmk-header nav { gap:.7rem; }
 }
 
 .tmk-menu-toggle {
@@ -846,7 +863,7 @@ interior designs stay intact. */
   }
 }
 
-@media(max-width:960px) {
+@media(max-width:1023px) {
   .tmk-header-inner {
     flex-wrap:wrap;
     gap:0;
@@ -855,6 +872,9 @@ interior designs stay intact. */
   }
   .tmk-menu-toggle {
     display:block;
+  }
+  .tmk-header-branding .tmk-candid-seal {
+    max-width:56px;
   }
   .tmk-header nav {
     display:none;
@@ -974,6 +994,9 @@ interior designs stay intact. */
 @media(max-width:640px) {
   .tmk-header-inner {
     width:calc(100% - 2rem);
+  }
+  .tmk-header-branding .tmk-candid-seal {
+    max-width:48px;
   }
   .tmk-brand img {
     width:72px;

@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 import { opportunities } from '../../data/opportunities.js'
+import CandidSeal, { CandidProfileLink } from '../public/CandidSeal.jsx'
 import NewsletterSignup from '../public/NewsletterSignup.jsx'
 export default function Footer() {
   const { pathname } = useLocation()
@@ -39,6 +40,14 @@ export default function Footer() {
         </div>
       </div>
     </div>
+    <section className="tmk-wrap tmk-candid-panel tmk-candid-footer" aria-labelledby="footer-transparency-title">
+      <div className="tmk-candid-copy">
+        <h3 id="footer-transparency-title">Committed to Transparency</h3>
+        <p>Dedicated to accountability, responsible stewardship and meaningful community impact.</p>
+        <CandidProfileLink />
+      </div>
+      <CandidSeal width={120} />
+    </section>
     <div className="tmk-wrap tmk-footer-bottom"><p>© {new Date().getFullYear()} The Mills Korner.</p>{!['/', '/about', '/opportunity', '/impact', '/stories', '/partners', '/events', '/get-involved', '/donate', '/contact'].includes(pathname) && !opportunities.some(({ slug }) => pathname === `/opportunity/${slug}`) && <p>Interior-page photography is representative and does not depict TMK participants.</p>}</div>
   </footer>
 }
